@@ -1,0 +1,27 @@
+# Python virtual environments
+venv/
+venv_uat/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+
+# React generated files
+node_modules/
+dist/
+
+# VS Code and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
