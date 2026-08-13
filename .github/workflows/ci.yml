@@ -11,6 +11,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      SECRET_KEY: "brightmart-ci-test-secret-key"
 
     defaults:
       run:
